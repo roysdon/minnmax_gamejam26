@@ -2,15 +2,21 @@ using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.Events;
 
+// Moves an object along its waypoints when started.
 public class PathFollower : MonoBehaviour
 {
-    // Transforms placed in editor form the object's path, visited in order
     public List<Transform> waypoints = new List<Transform>();
 
     public float speed = 2f;
-    // Trigger events once the final waypoint is reached
     public UnityEvent onArrived = new UnityEvent();
     private int nextWaypoint = -1;
+
+    public bool HasArrived => waypoints.Count > 0 && nextWaypoint >= waypoints.Count;
+
+    public void ResetPath()
+    {
+        nextWaypoint = -1;
+    }
 
     public void StartMoving()
     {
@@ -29,8 +35,7 @@ public class PathFollower : MonoBehaviour
             return;
         }
 
-        Transform waypoint = waypoints[nextWaypoint];        
-        // Skips a missing waypoint without breaking the pathing or throwing an error
+        Transform waypoint = waypoints[nextWaypoint];
         if (waypoint == null)
         {
             AdvanceWaypoint();
@@ -58,7 +63,6 @@ public class PathFollower : MonoBehaviour
     void OnDrawGizmos()
     {
         Gizmos.color = Color.cyan;
-        // Draws spheres at each waypoint with lines connecting them to show the full path
         Vector3 from = transform.position;
         for (int i = 0; i < waypoints.Count; i++)
         {
