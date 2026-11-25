@@ -1,11 +1,11 @@
 using UnityEngine;
 using UnityEngine.Events;
 
+// Something the player can use with E: shows a prompt and fires an event.
 public class Interactable : MonoBehaviour
 {
     public string prompt = "[E] Interact";
 
-    // Takes player's interact component so objects can affect player
     public UnityEvent<Interact> onInteract = new UnityEvent<Interact>();
 
     public void Use(Interact player)
