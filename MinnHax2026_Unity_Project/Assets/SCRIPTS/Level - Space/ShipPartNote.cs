@@ -4,8 +4,8 @@ using TMPro;
 public class ShipPartNote : MonoBehaviour
 {
 
-    public GameObject CinemachineCameraTarget; //used by sound interactions as well
-    public float pickupRange = 2.0f; //used by sound interactions as well
+    public GameObject CinemachineCameraTarget;
+    public float pickupRange = 2.0f;
     public TMP_Text note;
 
 
@@ -15,7 +15,7 @@ public class ShipPartNote : MonoBehaviour
         RaycastHit hit;
         if (Physics.Raycast(CinemachineCameraTarget.transform.position,CinemachineCameraTarget.transform.forward, out hit, pickupRange) && hit.collider.gameObject.layer == LayerMask.NameToLayer("ShipParts"))
         {
-            note.text = "(Too heavy. Maybe there's another way?')";
+            note.text = "(Too heavy to lift. Maybe there's another way?')";
         }
         else
         {

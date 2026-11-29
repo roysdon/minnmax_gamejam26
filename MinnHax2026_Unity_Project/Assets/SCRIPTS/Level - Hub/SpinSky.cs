@@ -1,6 +1,6 @@
 using UnityEngine;
 
-public class SpinSkybox : MonoBehaviour
+public class SpinSky : MonoBehaviour
 {
 
     void Update()
