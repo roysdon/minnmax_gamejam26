@@ -25,7 +25,6 @@ public class Astronaut : MonoBehaviour
 
         if (step == 0)
         {
-
             one.SetActive(true);
             two.SetActive(true);
             three.SetActive(true);
@@ -33,7 +32,6 @@ public class Astronaut : MonoBehaviour
 
         if (step > 2)
         {
-
             step = 2;
         }
 

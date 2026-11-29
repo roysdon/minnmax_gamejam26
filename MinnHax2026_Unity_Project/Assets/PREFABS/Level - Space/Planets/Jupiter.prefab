@@ -287,6 +287,7 @@ MonoBehaviour:
   isActive: 1
   heldSoundGraphic: {fileID: 0}
   blockedBy: {fileID: 0}
+  pulse: {fileID: 1705402997108236446, guid: 6a54ddf3d141e494b84d3ecd38782ba3, type: 3}
 --- !u!114 &2166087907629881446
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -302,3 +303,4 @@ MonoBehaviour:
   audioSource: {fileID: 2729670247306625474}
   audioSound: {fileID: 8300000, guid: 4eadce7f00d9b6e4fb7f500a8647ce43, type: 3}
   destination: Jupiter Slot
+  pulse: {fileID: 1705402997108236446, guid: 6a54ddf3d141e494b84d3ecd38782ba3, type: 3}
