@@ -1,4 +1,5 @@
 using UnityEngine;
+using TMPro;
 
 public class AttachToMobile : MonoBehaviour
 {
@@ -6,7 +7,8 @@ public class AttachToMobile : MonoBehaviour
     public AudioSource audioSource;
     public AudioClip audioSound;
     public string destination;
-
+    public GameObject pulse;
+    public TMP_Text line;
 
 
     public void Attach()
@@ -25,6 +27,9 @@ public class AttachToMobile : MonoBehaviour
 
             audioSource.clip = audioSound;
             audioSource.Play();
+
+            pulse.SetActive(true);
+            line.fontStyle = FontStyles.Strikethrough;
         }
     }
 }

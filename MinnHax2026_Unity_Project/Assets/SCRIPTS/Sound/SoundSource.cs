@@ -33,6 +33,8 @@ public class SoundSource : MonoBehaviour
 
     public bool CanBeCaptured => isActive && !IsBlocked;
 
+    public GameObject pulse;
+
     void Start()
     {
         if (!isActive)
@@ -79,6 +81,11 @@ public class SoundSource : MonoBehaviour
         if (mode == CaptureMode.Take)
         {
             GetComponent<AudioSource>().mute = true;
+        }
+
+        if (pulse != null)
+        {
+            pulse.SetActive(false);
         }
     }
 }

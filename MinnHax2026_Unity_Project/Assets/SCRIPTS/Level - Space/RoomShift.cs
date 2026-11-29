@@ -79,10 +79,4 @@ public class RoomShift : MonoBehaviour
             yield return 0;
         }
     }
-
-    public void Win()
-    {
-
-        Debug.Log("YOU WIN!!!");
-    }
 }

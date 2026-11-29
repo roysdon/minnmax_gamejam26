@@ -1,4 +1,5 @@
 using UnityEngine;
+using TMPro;
 
 public class MoveObject : MonoBehaviour
 {
@@ -7,6 +8,7 @@ public class MoveObject : MonoBehaviour
     public float moveSpeed;
     private bool moving = false;
     public GameObject newRocket;
+    public TMP_Text line;
 
     public void MoveToDestination()
     {
@@ -29,6 +31,7 @@ public class MoveObject : MonoBehaviour
 
         if (moving == true && gameObject.transform.position.y == 6.299f)
         {
+            line.fontStyle = FontStyles.Strikethrough;
             GameObject one = GameObject.Find("Thrusters");
             GameObject two = GameObject.Find("Body");
             GameObject three = GameObject.Find("Nose");

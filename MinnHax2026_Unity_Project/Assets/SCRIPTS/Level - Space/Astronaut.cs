@@ -1,4 +1,5 @@
 using UnityEngine;
+using TMPro;
 
 public class Astronaut : MonoBehaviour
 {
@@ -8,7 +9,8 @@ public class Astronaut : MonoBehaviour
     public GameObject one;
     public GameObject two;
     public GameObject three;
-
+    public GameObject pulse;
+    public TMP_Text line;
 
 
     void Start()
@@ -21,6 +23,7 @@ public class Astronaut : MonoBehaviour
     public void SwapRequest()
     {
 
+        pulse.SetActive(true);
         step += 1;
 
         if (step == 0)
@@ -28,6 +31,7 @@ public class Astronaut : MonoBehaviour
             one.SetActive(true);
             two.SetActive(true);
             three.SetActive(true);
+            line.fontStyle = FontStyles.Strikethrough;
         }
 
         if (step > 2)
@@ -40,6 +44,7 @@ public class Astronaut : MonoBehaviour
             gameObject.GetComponent<AudioSource>().mute = false;
             gameObject.GetComponent<AudioSource>().clip = requestSounds[step];
             gameObject.GetComponent<AudioSource>().Play();
+            pulse.SetActive(true);
         }
     }
 }
