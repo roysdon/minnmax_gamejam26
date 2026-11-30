@@ -7,6 +7,7 @@ public class Progress : MonoBehaviour
     public static bool treehouseDone = false;
 
     public Animator bigSafeAnimator;
+    public AudioSource safeRoomSource;
 
     public GameObject spaceSafe;
     public GameObject spacePrize;
@@ -39,6 +40,7 @@ public class Progress : MonoBehaviour
         if (spaceDone == true && treehouseDone == true)
         {
             bigSafeAnimator.SetTrigger("OpenSafe");
+            safeRoomSource.Play();
         }
     }
 }

@@ -17,6 +17,10 @@ public class ShipPartNote : MonoBehaviour
         {
             note.text = "(Too heavy to lift. Maybe there's another way?')";
         }
+        /*else if (Physics.Raycast(CinemachineCameraTarget.transform.position,CinemachineCameraTarget.transform.forward, out hit, pickupRange) && hit.collider.gameObject.layer == LayerMask.NameToLayer("Pushable"))
+        {
+            note.text = "[E] to Pick Up";
+        }*/
         else
         {
             note.text = "";
