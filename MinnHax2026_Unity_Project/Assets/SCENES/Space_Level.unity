@@ -13227,6 +13227,18 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
+  completesPuzzle: 0
+  hearingRadius: 0
+  acceptsPlayback: 1
+  blockedBy: {fileID: 0}
+  blockRadius: 6
+  requires: []
+  onReady:
+    m_PersistentCalls:
+      m_Calls: []
+  heardMessage: 
+  blockedMessage: 
+  readyMessage: 
 --- !u!1001 &569598131
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -35470,6 +35482,9 @@ MonoBehaviour:
   isActive: 1
   heldSoundGraphic: {fileID: 0}
   blockedBy: {fileID: 0}
+  silencedBy: {fileID: 0}
+  silenceRadius: 4
+  silenceFade: 0.3
   pulse: {fileID: 4489715064225748923}
 --- !u!114 &1349149069
 MonoBehaviour:
@@ -35483,6 +35498,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e203fd87d6c24821a17397e779da66fd, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Pickupable
+  displayName: 
   onPickedUp:
     m_PersistentCalls:
       m_Calls: []
@@ -40861,7 +40877,107 @@ MonoBehaviour:
   isActive: 1
   heldSoundGraphic: {fileID: 0}
   blockedBy: {fileID: 0}
+  silencedBy: {fileID: 0}
+  silenceRadius: 4
+  silenceFade: 0.3
   pulse: {fileID: 0}
+--- !u!1001 &1493788520
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 1344541635382671612, guid: 00fdf7b40cd074546a049e1ca0619acb, type: 3}
+      propertyPath: m_Pivot.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1344541635382671612, guid: 00fdf7b40cd074546a049e1ca0619acb, type: 3}
+      propertyPath: m_Pivot.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1344541635382671612, guid: 00fdf7b40cd074546a049e1ca0619acb, type: 3}
+      propertyPath: m_AnchorMax.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1344541635382671612, guid: 00fdf7b40cd074546a049e1ca0619acb, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1344541635382671612, guid: 00fdf7b40cd074546a049e1ca0619acb, type: 3}
+      propertyPath: m_AnchorMin.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1344541635382671612, guid: 00fdf7b40cd074546a049e1ca0619acb, type: 3}
+      propertyPath: m_AnchorMin.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1344541635382671612, guid: 00fdf7b40cd074546a049e1ca0619acb, type: 3}
+      propertyPath: m_SizeDelta.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1344541635382671612, guid: 00fdf7b40cd074546a049e1ca0619acb, type: 3}
+      propertyPath: m_SizeDelta.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1344541635382671612, guid: 00fdf7b40cd074546a049e1ca0619acb, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1344541635382671612, guid: 00fdf7b40cd074546a049e1ca0619acb, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1344541635382671612, guid: 00fdf7b40cd074546a049e1ca0619acb, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1344541635382671612, guid: 00fdf7b40cd074546a049e1ca0619acb, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1344541635382671612, guid: 00fdf7b40cd074546a049e1ca0619acb, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1344541635382671612, guid: 00fdf7b40cd074546a049e1ca0619acb, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1344541635382671612, guid: 00fdf7b40cd074546a049e1ca0619acb, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1344541635382671612, guid: 00fdf7b40cd074546a049e1ca0619acb, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1344541635382671612, guid: 00fdf7b40cd074546a049e1ca0619acb, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1344541635382671612, guid: 00fdf7b40cd074546a049e1ca0619acb, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1344541635382671612, guid: 00fdf7b40cd074546a049e1ca0619acb, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1344541635382671612, guid: 00fdf7b40cd074546a049e1ca0619acb, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7228083584456516708, guid: 00fdf7b40cd074546a049e1ca0619acb, type: 3}
+      propertyPath: m_Name
+      value: PauseMenu
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 00fdf7b40cd074546a049e1ca0619acb, type: 3}
 --- !u!65 &1504930991
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -40922,6 +41038,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e203fd87d6c24821a17397e779da66fd, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Pickupable
+  displayName: 
   onPickedUp:
     m_PersistentCalls:
       m_Calls: []
@@ -44836,6 +44953,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e203fd87d6c24821a17397e779da66fd, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Pickupable
+  displayName: 
   onPickedUp:
     m_PersistentCalls:
       m_Calls: []
@@ -44858,6 +44976,9 @@ MonoBehaviour:
   isActive: 1
   heldSoundGraphic: {fileID: 0}
   blockedBy: {fileID: 0}
+  silencedBy: {fileID: 0}
+  silenceRadius: 4
+  silenceFade: 0.3
   pulse: {fileID: 1359137687}
 --- !u!82 &1697436650
 AudioSource:
@@ -50759,6 +50880,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e203fd87d6c24821a17397e779da66fd, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Pickupable
+  displayName: 
   onPickedUp:
     m_PersistentCalls:
       m_Calls:
@@ -59398,6 +59520,9 @@ MonoBehaviour:
   isActive: 1
   heldSoundGraphic: {fileID: 0}
   blockedBy: {fileID: 0}
+  silencedBy: {fileID: 0}
+  silenceRadius: 4
+  silenceFade: 0.3
   pulse: {fileID: 8824997359724518784}
 --- !u!23 &139479520825760563
 MeshRenderer:
@@ -59587,6 +59712,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e203fd87d6c24821a17397e779da66fd, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Pickupable
+  displayName: 
   onPickedUp:
     m_PersistentCalls:
       m_Calls: []
@@ -60251,6 +60377,18 @@ MonoBehaviour:
           m_StringArgument: OpenSafe
           m_BoolArgument: 0
         m_CallState: 2
+  completesPuzzle: 0
+  hearingRadius: 0
+  acceptsPlayback: 1
+  blockedBy: {fileID: 0}
+  blockRadius: 6
+  requires: []
+  onReady:
+    m_PersistentCalls:
+      m_Calls: []
+  heardMessage: 
+  blockedMessage: 
+  readyMessage: 
 --- !u!95 &919132148208771332
 Animator:
   serializedVersion: 7
@@ -61732,6 +61870,18 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
+  completesPuzzle: 0
+  hearingRadius: 0
+  acceptsPlayback: 1
+  blockedBy: {fileID: 0}
+  blockRadius: 6
+  requires: []
+  onReady:
+    m_PersistentCalls:
+      m_Calls: []
+  heardMessage: 
+  blockedMessage: 
+  readyMessage: 
 --- !u!114 &2166087907041099004
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -62532,6 +62682,18 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
+  completesPuzzle: 0
+  hearingRadius: 0
+  acceptsPlayback: 1
+  blockedBy: {fileID: 0}
+  blockRadius: 6
+  requires: []
+  onReady:
+    m_PersistentCalls:
+      m_Calls: []
+  heardMessage: 
+  blockedMessage: 
+  readyMessage: 
 --- !u!114 &3469287836635814752
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -62637,6 +62799,18 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
+  completesPuzzle: 0
+  hearingRadius: 0
+  acceptsPlayback: 1
+  blockedBy: {fileID: 0}
+  blockRadius: 6
+  requires: []
+  onReady:
+    m_PersistentCalls:
+      m_Calls: []
+  heardMessage: 
+  blockedMessage: 
+  readyMessage: 
 --- !u!114 &3469287837018257989
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -62701,6 +62875,9 @@ MonoBehaviour:
   isActive: 1
   heldSoundGraphic: {fileID: 0}
   blockedBy: {fileID: 0}
+  silencedBy: {fileID: 0}
+  silenceRadius: 4
+  silenceFade: 0.3
   pulse: {fileID: 2060631648}
 --- !u!33 &3469287837989779661
 MeshFilter:
@@ -62787,6 +62964,18 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
+  completesPuzzle: 0
+  hearingRadius: 0
+  acceptsPlayback: 1
+  blockedBy: {fileID: 0}
+  blockRadius: 6
+  requires: []
+  onReady:
+    m_PersistentCalls:
+      m_Calls: []
+  heardMessage: 
+  blockedMessage: 
+  readyMessage: 
 --- !u!114 &3469287838080737580
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -62857,6 +63046,9 @@ MonoBehaviour:
   isActive: 1
   heldSoundGraphic: {fileID: 0}
   blockedBy: {fileID: 0}
+  silencedBy: {fileID: 0}
+  silenceRadius: 4
+  silenceFade: 0.3
   pulse: {fileID: 1149165715}
 --- !u!33 &3469287838586882893
 MeshFilter:
@@ -62975,8 +63167,10 @@ MonoBehaviour:
   pickupActionReference: {fileID: -7742390338421226882, guid: 4419d82f33d36e848b3ed5af4c8da37e, type: 3}
   CinemachineCameraTarget: {fileID: 2553451001203548143}
   pickupRange: 2
+  aimRadius: 0.3
   move: 180
   damp: 10
+  canCaptureSounds: 1
   takeSoundActionReference: {fileID: 7109297797430075192, guid: 4419d82f33d36e848b3ed5af4c8da37e, type: 3}
   playSoundActionReference: {fileID: -4804129657847684658, guid: 4419d82f33d36e848b3ed5af4c8da37e, type: 3}
   nextSoundActionReference: {fileID: 6406147917012426209, guid: 4419d82f33d36e848b3ed5af4c8da37e, type: 3}
@@ -62988,6 +63182,7 @@ MonoBehaviour:
   messageText: {fileID: 7796286214125274751}
   promptText: {fileID: 277731138508512279}
   clearDistance: 1.5
+  puzzleCompleteSound: {fileID: 0}
 --- !u!23 &3692795250346284592
 MeshRenderer:
   m_ObjectHideFlags: 0
@@ -63521,7 +63716,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   MoveSpeed: 4
-  SprintSpeed: 6.5
+  SprintSpeed: 7
   RotationSpeed: 2
   SpeedChangeRate: 10
   JumpHeight: 1.2
@@ -66967,6 +67162,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e203fd87d6c24821a17397e779da66fd, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Pickupable
+  displayName: 
   onPickedUp:
     m_PersistentCalls:
       m_Calls: []
@@ -67001,6 +67197,9 @@ MonoBehaviour:
   isActive: 1
   heldSoundGraphic: {fileID: 0}
   blockedBy: {fileID: 0}
+  silencedBy: {fileID: 0}
+  silenceRadius: 4
+  silenceFade: 0.3
   pulse: {fileID: 6941589580970819224}
 --- !u!1 &7457189811708628621
 GameObject:
@@ -67954,3 +68153,4 @@ SceneRoots:
   - {fileID: 543450652017012367}
   - {fileID: 1964648118}
   - {fileID: 207157810985035451}
+  - {fileID: 1493788520}
