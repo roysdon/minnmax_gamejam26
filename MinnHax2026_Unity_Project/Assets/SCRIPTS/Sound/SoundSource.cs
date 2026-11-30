@@ -42,6 +42,8 @@ public class SoundSource : MonoBehaviour
 
     public bool CanBeCaptured => isActive && !IsBlocked;
 
+    public GameObject pulse;
+
     public bool IsAudibleNear(Vector3 point, float radius)
     {
         return IsAudible && Vector3.Distance(transform.position, point) <= radius;
@@ -181,6 +183,11 @@ public class SoundSource : MonoBehaviour
         if (mode == CaptureMode.Take)
         {
             Audio.mute = true;
+        }
+
+        if (pulse != null)
+        {
+            pulse.SetActive(false);
         }
     }
 }
