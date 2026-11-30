@@ -12,6 +12,7 @@ public class SpaceToHub : MonoBehaviour
 	public void LoadHub()
 	{
 
+		Progress.spaceDone = true;
 		SceneManager.LoadScene("Hub");
 	}
 }
