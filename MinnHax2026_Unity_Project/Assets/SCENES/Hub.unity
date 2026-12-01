@@ -175,7 +175,7 @@ MonoBehaviour:
   - {fileID: 8300000, guid: 01fc6bc315bb84efdb89d0aad6380216, type: 3}
   - {fileID: 8300000, guid: 4eadce7f00d9b6e4fb7f500a8647ce43, type: 3}
   - {fileID: 8300000, guid: d51c7c6ed634343c7acd88fa568ba475, type: 3}
-  - {fileID: 8300000, guid: 7e3164091af3a1b46a5a2ed3c75a6bc1, type: 3}
+  - {fileID: 8300000, guid: 1e1f9750fe96cad41b680a28cc166c16, type: 3}
   - {fileID: 8300000, guid: bd5d3b7038bd42cba6aed54edc9cb1ad, type: 3}
   - {fileID: 8300000, guid: ac600f2ad7491044daeeb5cbf0441710, type: 3}
   - {fileID: 8300000, guid: 5bb9658b6e6e04666848da53c771a5fc, type: 3}
@@ -211,7 +211,7 @@ MonoBehaviour:
   deepRumble: {fileID: 8300000, guid: 2cbe28e4fa0740acb93911a9edc885a1, type: 3}
   gulp: {fileID: 8300000, guid: c7c706dcbf01f7a46a6cdc13c701b708, type: 3}
   sparkle: {fileID: 8300000, guid: 5e8d1ce1a94443edac57592880de8642, type: 3}
-  arpeggio: {fileID: 8300000, guid: 00dbeee18231946c1bde948a31eafe50, type: 3}
+  arpeggio: {fileID: 0}
   applause: {fileID: 8300000, guid: 0ed9b560b67729a49862b690bc439fe1, type: 3}
 --- !u!4 &25443412
 Transform:
@@ -1813,18 +1813,6 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 4716167537919237078, guid: e5036d391d08b4209abb3288c710f0e4, type: 3}
   m_PrefabInstance: {fileID: 779649624}
   m_PrefabAsset: {fileID: 0}
---- !u!114 &864401109
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 5637285538138897910}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 4cce655d94d633149840c7c396f7829c, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Labels
 --- !u!1 &878607797
 GameObject:
   m_ObjectHideFlags: 0
@@ -8182,7 +8170,6 @@ GameObject:
   - component: {fileID: 8438947932568489097}
   - component: {fileID: 5843094201298089323}
   - component: {fileID: 3677348068509455061}
-  - component: {fileID: 864401109}
   - component: {fileID: 8438947932568489098}
   m_Layer: 8
   m_Name: Player
