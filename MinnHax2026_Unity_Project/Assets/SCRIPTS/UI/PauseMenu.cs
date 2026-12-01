@@ -16,6 +16,7 @@ public class PauseMenu : MonoBehaviour
     public Slider volumeSlider = null;
     public TMP_Text volumeValue = null;
     public Button resumeButton = null;
+    public Button quitButton = null;
 
     [Header("Return to Hub")]
     public Button hubButton = null;
@@ -83,6 +84,7 @@ public class PauseMenu : MonoBehaviour
         SetVolume(volumeSlider.value);
 
         resumeButton.onClick.AddListener(Resume);
+        if (quitButton != null) quitButton.onClick.AddListener(Quit);
 
         if (hubButton != null)
         {
@@ -137,7 +139,14 @@ public class PauseMenu : MonoBehaviour
         Time.timeScale = 1f;
         Cursor.lockState = CursorLockMode.Locked;
         Cursor.visible = false;
+        Physics.gravity = new Vector3(0f, -9.81f, 0f);
         SceneManager.LoadScene(hubScene);
+    }
+
+    void Quit()
+    {
+        PlayerPrefs.Save();
+        Application.Quit();
     }
 
     public void Pause()

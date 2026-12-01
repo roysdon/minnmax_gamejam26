@@ -13,6 +13,8 @@ public class SpaceToHub : MonoBehaviour
 	{
 
 		Progress.spaceDone = true;
+		// Bring gravity back to normal after level
+		Physics.gravity = new Vector3(0f, -9.81f, 0f);
 		SceneManager.LoadScene("Hub");
 	}
 }

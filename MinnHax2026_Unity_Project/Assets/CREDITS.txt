@@ -14,7 +14,11 @@ Milan Uherčík - Synth brick (CC BY 3.0)
 sirkitree - Toy Mouse (CC BY 3.0)
 Thanks also to (CC0): Quaternius (Stylized Nature MegaKit, Bench, Flowers, Fox/Horse/Stag Statues), Kay Lousberg (Arch, Post Lantern), iPoly3D (Mic)
 
+FONTS
+Omnibus-Type - Archivo Black (SIL OFL 1.1)
+
 LICENSES
 CC BY 3.0 / 4.0: creativecommons.org/licenses/by/3.0, creativecommons.org/licenses/by/4.0
 CC BY-NC 4.0: creativecommons.org/licenses/by-nc/4.0 (non-commercial use only)
 CC0: public domain, creativecommons.org/publicdomain/zero/1.0
+SIL OFL 1.1: openfontlicense.org

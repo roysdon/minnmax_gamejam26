@@ -14,6 +14,8 @@ public class Progress : MonoBehaviour
     public GameObject treehouseSafe;
     public GameObject treehousePrize;
 
+    public HubFinale finale;
+
 
 
     void Start()
@@ -39,8 +41,15 @@ public class Progress : MonoBehaviour
         
         if (spaceDone == true && treehouseDone == true)
         {
-            bigSafeAnimator.SetTrigger("OpenSafe");
-            safeRoomSource.Play();
+            if (finale != null)
+            {
+                finale.Begin();
+            }
+            else
+            {
+                bigSafeAnimator.SetTrigger("OpenSafe");
+                safeRoomSource.Play();
+            }
         }
     }
 }

@@ -7,6 +7,17 @@ public class TreeToHub : MonoBehaviour
 
     private bool leaving;
 
+    void Awake()
+    {
+        // Leave once the crown safe's door has opened
+        Transform safe = transform.Find("Safe");
+        HingeSwing door = safe != null ? safe.GetComponentInChildren<HingeSwing>(true) : null;
+        if (door != null)
+        {
+            door.onOpened.AddListener(ReturnToHub);
+        }
+    }
+
     public void ReturnToHub()
     {
         if (leaving)
@@ -15,6 +26,12 @@ public class TreeToHub : MonoBehaviour
         }
         leaving = true;
         Invoke(nameof(LoadHub), delay);
+    }
+
+    public void TakeBonsai()
+    {
+        CancelInvoke(nameof(LoadHub));
+        LoadHub();
     }
 
     void LoadHub()
