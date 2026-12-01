@@ -3,20 +3,23 @@ using TMPro;
 using UnityEngine;
 using UnityEngine.InputSystem;
 
+// The player's pickup, use and sound controls.
 public class Interact : MonoBehaviour
 {
-
     [Header("Pickup")]
     public Transform holdArea;
     private GameObject heldObj;
     private Rigidbody heldObjRB;
 	public InputActionReference pickupActionReference;
-    public GameObject CinemachineCameraTarget; //used by sound interactions as well
-    public float pickupRange = 2.0f; //used by sound interactions as well
+    public GameObject CinemachineCameraTarget;
+    public float pickupRange = 3.0f;
+    public float aimRadius = 0.3f;
     public float move = 180.0f;
     public float damp = 10.0f;
 
     [Header("Interact w/ Sound")]
+    public bool canCaptureSounds = true;
+    public bool canPlaySounds = true;
     public InputActionReference takeSoundActionReference;
     public InputActionReference playSoundActionReference;
     public InputActionReference nextSoundActionReference;
@@ -27,17 +30,23 @@ public class Interact : MonoBehaviour
     private GameObject heldWaveform;
     [SerializeField] private TMP_Text soundListText = null;
 
-    // Message shown on HUD for a set duration
     public TMP_Text messageText = null;
     private float messageHideTime;
 
-    // Object interaction prompt text
     public TMP_Text promptText = null;
 
     private AudioClip SelectedSound => selectedSoundIndex >= 0 ? recordedSounds[selectedSoundIndex] : null;
 
+    public static Interact Local { get; private set; }
+
     [Header("Sound Puzzle Progress")]
     public float clearDistance = 1.5f;
+    public AudioClip puzzleCompleteSound = null;
+
+    void Awake()
+    {
+        Local = this;
+    }
 
     void Start()
     {
@@ -46,37 +55,42 @@ public class Interact : MonoBehaviour
 
     void Update()
     {
-        Interactable lookedAt = FindTargetInteractable();
-        UpdatePromptText(lookedAt);
+        Interactable lookedAt = null;
+        GameObject pickupTarget = null;
+        if (FindAimHit(out RaycastHit aimHit))
+        {
+            lookedAt = aimHit.transform.GetComponentInParent<Interactable>();
+            if (aimHit.transform.CompareTag("Pickup"))
+            {
+                pickupTarget = aimHit.transform.gameObject;
+            }
+        }
+        UpdatePromptText(lookedAt, pickupTarget);
 
         if (pickupActionReference.action.triggered)
         {
-            if (heldObj == null && lookedAt != null)
-            {
-                lookedAt.Use(this);
-            }
-            else if (heldObj == null)
-            {
-                RaycastHit hit;
-                if (Physics.Raycast(CinemachineCameraTarget.transform.position,CinemachineCameraTarget.transform.forward, out hit, pickupRange) && hit.transform.CompareTag("Pickup"))
-                {
-                    PickupObject(hit.transform.gameObject);
-                }
-            }
-            else
+            if (heldObj != null)
             {
                 DropObject();
             }
+            else if (lookedAt != null)
+            {
+                lookedAt.Use(this);
+            }
+            else if (pickupTarget != null)
+            {
+                PickupObject(pickupTarget);
+            }
         }
 
-        if (takeSoundActionReference.action.triggered)
+        if (canCaptureSounds && takeSoundActionReference.action.triggered)
         {
             RaycastHit hit;
             if (Physics.Raycast(CinemachineCameraTarget.transform.position,CinemachineCameraTarget.transform.forward, out hit, pickupRange) && hit.transform.TryGetComponent(out SoundSource source))
             {
                 if (source.IsBlocked)
                 {
-                    ShowMessage("Sound is blocked", 2.0f);
+                    ShowMessage("That sound is blocked.", 2.0f);
                 }
                 else if (source.CanBeCaptured)
                 {
@@ -85,12 +99,12 @@ public class Interact : MonoBehaviour
             }
         }
 
-        if (playSoundActionReference.action.triggered)
+        if (canPlaySounds && playSoundActionReference.action.triggered)
         {
             PlaySound();
         }
 
-        if (nextSoundActionReference.action.triggered)
+        if (canPlaySounds && nextSoundActionReference.action.triggered)
         {
             CycleSound(true);
         }
@@ -106,66 +120,84 @@ public class Interact : MonoBehaviour
         }
     }
 
-    Interactable FindTargetInteractable()
+    bool FindAimHit(out RaycastHit hit)
     {
-        RaycastHit hit;
-        if (Physics.Raycast(CinemachineCameraTarget.transform.position, CinemachineCameraTarget.transform.forward, out hit, pickupRange))
-        {
-            return hit.transform.GetComponentInParent<Interactable>();
-        }
-        return null;
+        Transform eye = CinemachineCameraTarget.transform;
+        return Physics.SphereCast(eye.position, aimRadius, eye.forward, out hit, pickupRange, Physics.DefaultRaycastLayers, QueryTriggerInteraction.Collide);
     }
 
-    void UpdatePromptText(Interactable lookedAt)
+    void UpdatePromptText(Interactable lookedAt, GameObject pickupTarget)
     {
         if (promptText == null)
         {
             return;
         }
 
-        string prompt = lookedAt != null ? lookedAt.prompt : "";
+        string prompt = "";
+        if (heldObj != null)
+        {
+            prompt = "[E] Put down " + DisplayName(heldObj);
+        }
+        else if (lookedAt != null)
+        {
+            prompt = lookedAt.prompt;
+        }
+        else if (pickupTarget != null)
+        {
+            prompt = "[E] Pick up " + DisplayName(pickupTarget);
+        }
+
         if (promptText.text != prompt)
         {
             promptText.text = prompt;
         }
     }
 
+    // "the owl": the Pickupable's display name, or "the " + the object's name
+    public static string DisplayName(GameObject target)
+    {
+        if (target.TryGetComponent(out Pickupable pickupable) && !string.IsNullOrEmpty(pickupable.displayName))
+        {
+            return pickupable.displayName;
+        }
+        return "the " + target.name.Replace("NPC_", "").Replace("_", " ").ToLower();
+    }
+
+    public void DropHeld()
+    {
+        if (heldObj != null)
+        {
+            DropObject();
+        }
+    }
+
+    public GameObject HeldObject => heldObj;
+
     void FixedUpdate()
     {
-
         if (heldObj != null)
         {
             AdjustItem();
-        } 
+        }
     }
 
     void AdjustItem()
     {
-
         if(Vector3.Distance(heldObj.transform.position, holdArea.position) > 0.1f)
         {
             Vector3 moveDirection = (holdArea.position - heldObj.transform.position);
-            //heldObjRB.AddForce(moveDirection * move, ForceMode.Force);
-            //heldObjRB.MovePosition(heldObj.transform.position + moveDirection * Time.deltaTime * move);
-            //heldObjRB.linearVelocity = moveDirection * move;
-            //heldObjRB.linearVelocity = moveDirection / Mathf.Max((moveDirection.magnitude / move), Time.fixedDeltaTime);
-            //heldObjRB.MovePosition(holdArea.position);
             Vector3 adjustForce = (moveDirection * move) - (heldObjRB.linearVelocity * damp);
             heldObjRB.AddForce(adjustForce, ForceMode.Force);
-             
         }
     }
 
     void PickupObject(GameObject pickObj)
     {
-
         if (pickObj.GetComponent<Rigidbody>())
         {
             heldObjRB = pickObj.GetComponent<Rigidbody>();
             heldObjRB.useGravity = false;
             heldObjRB.linearDamping = 5.0f;
-            //heldObjRB.angularDamping = 0;
-            //heldObjRB.constraints = RigidbodyConstraints.FreezeRotation;
             heldObjRB.transform.parent = holdArea;
             heldObj = pickObj;
 
@@ -174,15 +206,12 @@ public class Interact : MonoBehaviour
                 pickupable.PickedUp();
             }
         }
-    }   
+    }
 
     void DropObject()
     {
-
         heldObjRB.useGravity = true;
         heldObjRB.linearDamping = 0;
-        //heldObjRB.angularDamping = 0.05f; 
-        //heldObjRB.constraints = RigidbodyConstraints.None;
         heldObjRB.transform.parent = null;
 
         if (heldObj.TryGetComponent(out Pickupable pickupable))
@@ -195,7 +224,6 @@ public class Interact : MonoBehaviour
 
     void AdjustPic()
     {
-
         heldWaveform.transform.SetParent(holdArea2.transform);
     }
 
@@ -273,7 +301,23 @@ public class Interact : MonoBehaviour
         soundListText.text = text;
     }
 
-    void ShowMessage(string message, float duration)
+    public void PlayPuzzleComplete()
+    {
+        if (puzzleCompleteSound != null && playerAudioSource != null)
+        {
+            playerAudioSource.PlayOneShot(puzzleCompleteSound);
+        }
+    }
+
+    public static void Announce(Vector3 from, string message, float range = 12f)
+    {
+        if (Local != null && message.Length > 0 && Vector3.Distance(Local.transform.position, from) <= range)
+        {
+            Local.ShowMessage(message, 3f);
+        }
+    }
+
+    public void ShowMessage(string message, float duration)
     {
         if (messageText == null)
         {
@@ -287,15 +331,12 @@ public class Interact : MonoBehaviour
 
     void PlaySound()
     {
-
         if (SelectedSound != null)
         {
             playerAudioSource.Stop();
             playerAudioSource.clip = SelectedSound;
             playerAudioSource.Play();
 
-            //RaycastHit hit;
-            // && Physics.Raycast(CinemachineCameraTarget.transform.position,CinemachineCameraTarget.transform.forward, out hit, pickupRange) && hit.transform.CompareTag("Sound")
             SoundReceiver receiver = FindReceiverInRange(SelectedSound);
             if (receiver != null)
             {

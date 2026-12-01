@@ -530,8 +530,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   MoveSpeed: 4
-  SprintSpeed: 6
-  RotationSpeed: 1
+  SprintSpeed: 7
+  RotationSpeed: 2
   SpeedChangeRate: 10
   JumpHeight: 1.2
   Gravity: -15
@@ -695,9 +695,11 @@ MonoBehaviour:
   holdArea: {fileID: 2611018495772818802}
   pickupActionReference: {fileID: -7742390338421226882, guid: 4419d82f33d36e848b3ed5af4c8da37e, type: 3}
   CinemachineCameraTarget: {fileID: 2553451002053573582}
-  pickupRange: 2
+  pickupRange: 3
+  aimRadius: 0.3
   move: 180
   damp: 10
+  canCaptureSounds: 1
   takeSoundActionReference: {fileID: 7109297797430075192, guid: 4419d82f33d36e848b3ed5af4c8da37e, type: 3}
   playSoundActionReference: {fileID: -4804129657847684658, guid: 4419d82f33d36e848b3ed5af4c8da37e, type: 3}
   nextSoundActionReference: {fileID: 6406147917012426209, guid: 4419d82f33d36e848b3ed5af4c8da37e, type: 3}
@@ -709,6 +711,7 @@ MonoBehaviour:
   messageText: {fileID: 7796286213298102878}
   promptText: {fileID: 277731138594912310}
   clearDistance: 1.5
+  puzzleCompleteSound: {fileID: 8300000, guid: 42d5943cfeedc4bc3b179a4b2960a910, type: 3}
 --- !u!1 &6017270122311352942
 GameObject:
   m_ObjectHideFlags: 0

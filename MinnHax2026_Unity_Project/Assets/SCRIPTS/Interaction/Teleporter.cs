@@ -1,10 +1,8 @@
 using UnityEngine;
 
-// Moves the player to a target location (top of a rope, through a door, down a hole...).
-// Wire an Interactable's On Interact to Teleport.
+// Moves the player to a target location.
 public class Teleporter : MonoBehaviour
 {
-    // Where the player ends up: place it above the floor, clear of walls
     public Transform target = null;
 
     public void Teleport(Interact player)
@@ -15,7 +13,6 @@ public class Teleporter : MonoBehaviour
             return;
         }
 
-        // A CharacterController overrides transform changes while enabled, so turn it off for the move
         CharacterController controller = player.GetComponent<CharacterController>();
         if (controller != null)
         {
