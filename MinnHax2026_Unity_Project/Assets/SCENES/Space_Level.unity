@@ -2142,7 +2142,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 3101e8551a5f1fe4bb726d494adc37b2, type: 3}
       propertyPath: m_Name
-      value: Cute Alien Character
+      value: Lil Alien Guy
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 3101e8551a5f1fe4bb726d494adc37b2, type: 3}
       propertyPath: m_Layer
@@ -5069,7 +5069,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 3101e8551a5f1fe4bb726d494adc37b2, type: 3}
       propertyPath: m_Name
-      value: Cute Alien Character (8)
+      value: Lil Alien Guy
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 3101e8551a5f1fe4bb726d494adc37b2, type: 3}
       propertyPath: m_Layer
@@ -6864,7 +6864,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 8b5cc280d50e2e147a57aaaaa84f2cfe, type: 3}
       propertyPath: m_Name
-      value: rock_largeB (1)
+      value: Rock
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 8b5cc280d50e2e147a57aaaaa84f2cfe, type: 3}
       propertyPath: m_Layer
@@ -9212,7 +9212,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: b0e0f831c737e384281f8e6b45f1eb0c, type: 3}
       propertyPath: m_Name
-      value: rock (1)
+      value: Rock
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: b0e0f831c737e384281f8e6b45f1eb0c, type: 3}
       propertyPath: m_Layer
@@ -11867,7 +11867,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 3101e8551a5f1fe4bb726d494adc37b2, type: 3}
       propertyPath: m_Name
-      value: Cute Alien Character (14)
+      value: Lil Alien Guy
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 3101e8551a5f1fe4bb726d494adc37b2, type: 3}
       propertyPath: m_Layer
@@ -14496,7 +14496,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: de6ff382ff6a28843930f14dc8645e97, type: 3}
       propertyPath: m_Name
-      value: plantSmall1
+      value: Plant
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: de6ff382ff6a28843930f14dc8645e97, type: 3}
       propertyPath: m_Layer
@@ -15389,7 +15389,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 3101e8551a5f1fe4bb726d494adc37b2, type: 3}
       propertyPath: m_Name
-      value: Cute Alien Character (12)
+      value: Lil Alien Guy
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 3101e8551a5f1fe4bb726d494adc37b2, type: 3}
       propertyPath: m_Layer
@@ -17491,7 +17491,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 3101e8551a5f1fe4bb726d494adc37b2, type: 3}
       propertyPath: m_Name
-      value: Cute Alien Character (1)
+      value: Lil Alien Guy
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 3101e8551a5f1fe4bb726d494adc37b2, type: 3}
       propertyPath: m_Layer
@@ -18188,7 +18188,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 3101e8551a5f1fe4bb726d494adc37b2, type: 3}
       propertyPath: m_Name
-      value: Cute Alien Character (9)
+      value: Lil Alien Guy
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 3101e8551a5f1fe4bb726d494adc37b2, type: 3}
       propertyPath: m_Layer
@@ -18341,7 +18341,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 3101e8551a5f1fe4bb726d494adc37b2, type: 3}
       propertyPath: m_Name
-      value: Cute Alien Character (7)
+      value: Lil Alien Guy
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 3101e8551a5f1fe4bb726d494adc37b2, type: 3}
       propertyPath: m_Layer
@@ -18804,7 +18804,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 07f36824e3670df4595a0c033d76982f, type: 3}
       propertyPath: m_Name
-      value: plantSmall2
+      value: Plant
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 07f36824e3670df4595a0c033d76982f, type: 3}
       propertyPath: m_Layer
@@ -19011,7 +19011,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 3101e8551a5f1fe4bb726d494adc37b2, type: 3}
       propertyPath: m_Name
-      value: Cute Alien Character (5)
+      value: Lil Alien Guy
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 3101e8551a5f1fe4bb726d494adc37b2, type: 3}
       propertyPath: m_Layer
@@ -22310,7 +22310,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 3101e8551a5f1fe4bb726d494adc37b2, type: 3}
       propertyPath: m_Name
-      value: Cute Alien Character (11)
+      value: Lil Alien Guy
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 3101e8551a5f1fe4bb726d494adc37b2, type: 3}
       propertyPath: m_Layer
@@ -25763,7 +25763,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 3101e8551a5f1fe4bb726d494adc37b2, type: 3}
       propertyPath: m_Name
-      value: Cute Alien Character (2)
+      value: Lil Alien Guy
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 3101e8551a5f1fe4bb726d494adc37b2, type: 3}
       propertyPath: m_Layer
@@ -28000,7 +28000,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 3101e8551a5f1fe4bb726d494adc37b2, type: 3}
       propertyPath: m_Name
-      value: Cute Alien Character (10)
+      value: Lil Alien Guy
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 3101e8551a5f1fe4bb726d494adc37b2, type: 3}
       propertyPath: m_Layer
@@ -29165,7 +29165,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 3101e8551a5f1fe4bb726d494adc37b2, type: 3}
       propertyPath: m_Name
-      value: Cute Alien Character (16)
+      value: Lil Alien Guy
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 3101e8551a5f1fe4bb726d494adc37b2, type: 3}
       propertyPath: m_Layer
@@ -31242,7 +31242,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!33 &1176637333
 MeshFilter:
   m_ObjectHideFlags: 10
@@ -31667,7 +31667,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: fed11417c1d2b6744b65fb60e2b2ef82, type: 3}
       propertyPath: m_Name
-      value: desk_computer
+      value: Console
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: fed11417c1d2b6744b65fb60e2b2ef82, type: 3}
       propertyPath: m_Layer
@@ -34348,7 +34348,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 8b5cc280d50e2e147a57aaaaa84f2cfe, type: 3}
       propertyPath: m_Name
-      value: rock_largeB
+      value: Rock
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 8b5cc280d50e2e147a57aaaaa84f2cfe, type: 3}
       propertyPath: m_Layer
@@ -34493,7 +34493,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 65907e4aebc9c5d41811639ea62e60ab, type: 3}
       propertyPath: m_Name
-      value: satelliteDish_detailed
+      value: Radar
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 65907e4aebc9c5d41811639ea62e60ab, type: 3}
       propertyPath: m_Layer
@@ -35242,7 +35242,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 3101e8551a5f1fe4bb726d494adc37b2, type: 3}
       propertyPath: m_Name
-      value: Cute Alien Character (15)
+      value: Lil Alien Guy
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 3101e8551a5f1fe4bb726d494adc37b2, type: 3}
       propertyPath: m_Layer
@@ -35650,7 +35650,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 3101e8551a5f1fe4bb726d494adc37b2, type: 3}
       propertyPath: m_Name
-      value: Cute Alien Character (4)
+      value: Lil Alien Guy
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 3101e8551a5f1fe4bb726d494adc37b2, type: 3}
       propertyPath: m_Layer
@@ -36789,7 +36789,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: b0e0f831c737e384281f8e6b45f1eb0c, type: 3}
       propertyPath: m_Name
-      value: rock (2)
+      value: Rock
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: b0e0f831c737e384281f8e6b45f1eb0c, type: 3}
       propertyPath: m_Layer
@@ -37995,7 +37995,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 3101e8551a5f1fe4bb726d494adc37b2, type: 3}
       propertyPath: m_Name
-      value: Cute Alien Character (3)
+      value: Lil Alien Guy
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 3101e8551a5f1fe4bb726d494adc37b2, type: 3}
       propertyPath: m_Layer
@@ -38327,7 +38327,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 3101e8551a5f1fe4bb726d494adc37b2, type: 3}
       propertyPath: m_Name
-      value: Cute Alien Character (17)
+      value: Lil Alien Guy
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 3101e8551a5f1fe4bb726d494adc37b2, type: 3}
       propertyPath: m_Layer
@@ -38529,7 +38529,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 3101e8551a5f1fe4bb726d494adc37b2, type: 3}
       propertyPath: m_Name
-      value: Cute Alien Character (6)
+      value: Lil Alien Guy
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 3101e8551a5f1fe4bb726d494adc37b2, type: 3}
       propertyPath: m_Layer
@@ -38662,7 +38662,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: c46a6ad7384a4f243b54aa4109ec4cd0, type: 3}
       propertyPath: m_Name
-      value: plantSmall3
+      value: Plant
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: c46a6ad7384a4f243b54aa4109ec4cd0, type: 3}
       propertyPath: m_Layer
@@ -40675,7 +40675,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 563cf74be9d34df4b95a17808965bdc2, type: 3}
       propertyPath: m_Name
-      value: radio (1)
+      value: Radio
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 563cf74be9d34df4b95a17808965bdc2, type: 3}
       propertyPath: m_Layer
@@ -41226,6 +41226,30 @@ PrefabInstance:
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 8269828011719723252, guid: 00fdf7b40cd074546a049e1ca0619acb, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 9004586423306317516, guid: 00fdf7b40cd074546a049e1ca0619acb, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 9004586423306317516, guid: 00fdf7b40cd074546a049e1ca0619acb, type: 3}
+      propertyPath: m_AnchorMin.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 9004586423306317516, guid: 00fdf7b40cd074546a049e1ca0619acb, type: 3}
+      propertyPath: m_SizeDelta.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 9004586423306317516, guid: 00fdf7b40cd074546a049e1ca0619acb, type: 3}
+      propertyPath: m_SizeDelta.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 9004586423306317516, guid: 00fdf7b40cd074546a049e1ca0619acb, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 9004586423306317516, guid: 00fdf7b40cd074546a049e1ca0619acb, type: 3}
       propertyPath: m_AnchoredPosition.y
       value: 0
       objectReference: {fileID: 0}
@@ -43391,7 +43415,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: b0e0f831c737e384281f8e6b45f1eb0c, type: 3}
       propertyPath: m_Name
-      value: rock (3)
+      value: Rock
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: b0e0f831c737e384281f8e6b45f1eb0c, type: 3}
       propertyPath: m_Layer
@@ -46744,7 +46768,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: b0e0f831c737e384281f8e6b45f1eb0c, type: 3}
       propertyPath: m_Name
-      value: rock
+      value: Rock
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: b0e0f831c737e384281f8e6b45f1eb0c, type: 3}
       propertyPath: m_Layer
@@ -48459,7 +48483,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 3101e8551a5f1fe4bb726d494adc37b2, type: 3}
       propertyPath: m_Name
-      value: Cute Alien Character (13)
+      value: Lil Alien Guy
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 3101e8551a5f1fe4bb726d494adc37b2, type: 3}
       propertyPath: m_Layer
@@ -48992,7 +49016,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 6e75559b4ee988c4f86e4a7492bf0665, type: 3}
       propertyPath: m_Name
-      value: televisionAntenna
+      value: Antenna
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 6e75559b4ee988c4f86e4a7492bf0665, type: 3}
       propertyPath: m_Layer
@@ -51138,7 +51162,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &1964648118
 Transform:
   m_ObjectHideFlags: 0
@@ -57284,7 +57308,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 8b5cc280d50e2e147a57aaaaa84f2cfe, type: 3}
       propertyPath: m_Name
-      value: rock_largeB (2)
+      value: Rock
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 8b5cc280d50e2e147a57aaaaa84f2cfe, type: 3}
       propertyPath: m_Layer
@@ -60549,7 +60573,7 @@ GameObject:
   - component: {fileID: 1697436648}
   - component: {fileID: 3469287838101453740}
   m_Layer: 6
-  m_Name: radio (4)
+  m_Name: Radio
   m_TagString: Pickup
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -60591,7 +60615,7 @@ GameObject:
   - component: {fileID: 1349149068}
   - component: {fileID: 1349149069}
   m_Layer: 6
-  m_Name: radio
+  m_Name: Radio
   m_TagString: Pickup
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -60613,7 +60637,7 @@ GameObject:
   - component: {fileID: 1962275715}
   - component: {fileID: 3469287837810531121}
   m_Layer: 6
-  m_Name: radio (2)
+  m_Name: Radio
   m_TagString: Pickup
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -60795,7 +60819,7 @@ GameObject:
   - component: {fileID: 1363187955}
   - component: {fileID: 3469287838308298913}
   m_Layer: 6
-  m_Name: radio (3)
+  m_Name: Radio
   m_TagString: Pickup
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -66774,7 +66798,7 @@ AudioSource:
   m_audioClip: {fileID: 0}
   m_Resource: {fileID: 0}
   m_PlayOnAwake: 0
-  m_Volume: 1
+  m_Volume: 0.92
   m_Pitch: 1
   Loop: 1
   Mute: 0

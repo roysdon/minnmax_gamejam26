@@ -53,6 +53,7 @@ public class RoomShift : MonoBehaviour
         {
             this.GetComponent<AudioSource>().Play();
             GameObject planet = Instantiate(planets[i], transform.position, transform.rotation);
+            planet.name = planets[i].name;
             planet.GetComponent<Rigidbody>().AddForce((new Vector3(Random.Range(-2f,2f), yForce, Random.Range(-2f,2f))), ForceMode.Impulse);
             yield return new WaitForSeconds(0.3f);
 

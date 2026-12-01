@@ -15,7 +15,7 @@ GameObject:
   - component: {fileID: 2223235383101964734}
   - component: {fileID: 4294925108789024709}
   m_Layer: 6
-  m_Name: MinnMax
+  m_Name: JeffM Orb
   m_TagString: Pickup
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
