@@ -1,0 +1,20 @@
+SOUNDS (freesound.org)
+Harbour11 - "Trumpet1.wav" (CC BY 4.0)
+JPBILLINGSLEYJR - "tufted titmouse calling" (CC BY-NC 4.0)
+Robinhood76 - "13146 inserting casette into tape deck" (CC BY-NC 4.0)
+Thanks also to (CC0): SnowFightStudios, aunrea, xoiziox, DreamSavvyr, rabeladdie, Qvantor, el_boss, IndyArts, elliotlp, prozaciswack, NaturesTemper, sheilaruiz6666
+
+MODELS (poly.pizza)
+Poly by Google - Beanstalk, Cobra, Frog, Grasshopper, Lily pad, Log, Long eared owl, Record player, Sparrow, Tree branch, Trumpet, Vines, Vinyl record (CC BY 3.0)
+Zsky - Bass, Drum Set, Flower Bed, Flower Pot, Guitar (CC BY 3.0)
+Chris Ross - Bonsai Tree (CC BY 3.0)
+Jason Toff - Casette Player (CC BY 3.0)
+jeremy - Bee (CC BY 3.0)
+Milan Uherčík - Synth brick (CC BY 3.0)
+sirkitree - Toy Mouse (CC BY 3.0)
+Thanks also to (CC0): Quaternius (Stylized Nature MegaKit, Bench, Flowers, Fox/Horse/Stag Statues), Kay Lousberg (Arch, Post Lantern), iPoly3D (Mic)
+
+LICENSES
+CC BY 3.0 / 4.0: creativecommons.org/licenses/by/3.0, creativecommons.org/licenses/by/4.0
+CC BY-NC 4.0: creativecommons.org/licenses/by-nc/4.0 (non-commercial use only)
+CC0: public domain, creativecommons.org/publicdomain/zero/1.0

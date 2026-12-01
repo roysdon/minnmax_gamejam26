@@ -1,3 +1,4 @@
+using System.Collections.Generic;
 using StarterAssets;
 using TMPro;
 using UnityEngine;
@@ -22,6 +23,14 @@ public class PauseMenu : MonoBehaviour
     public Button confirmYes = null;
     public Button confirmNo = null;
     public string hubScene = "Hub";
+
+    [Header("Credits")]
+    public Button creditsButton = null;
+    public GameObject creditsPanel = null;
+    public TMP_Text creditsText = null;
+    public Button creditsBack = null;
+    public TextAsset creditsFile = null;
+    public List<string> madeBy = new List<string> { "honeybadgermd", "richpb", "Rushamon", "TheFarmerJosh", "wren"};
 
     public float baseLookSpeed = 2f;
 
@@ -48,6 +57,10 @@ public class PauseMenu : MonoBehaviour
         if (confirmPanel != null)
         {
             confirmPanel.SetActive(false);
+        }
+        if (creditsPanel != null)
+        {
+            creditsPanel.SetActive(false);
         }
     }
 
@@ -79,15 +92,33 @@ public class PauseMenu : MonoBehaviour
         }
         if (confirmYes != null) confirmYes.onClick.AddListener(ReturnToHub);
         if (confirmNo != null) confirmNo.onClick.AddListener(() => ShowConfirm(false));
+
+        if (creditsButton != null) creditsButton.onClick.AddListener(() => ShowCredits(true));
+        if (creditsBack != null) creditsBack.onClick.AddListener(() => ShowCredits(false));
+        if (creditsText != null)
+        {
+            // Centered heading and names (1.5x and 2x), then the asset list at normal size, left-aligned
+            creditsText.text = "<align=center><size=150%><b>Made By</b></size>\n<size=200%>" + string.Join("\n", madeBy) + "</size></align>\n\n"
+                + (creditsFile != null ? creditsFile.text : "");
+        }
     }
 
     void Update()
     {
         if (Keyboard.current != null && Keyboard.current.escapeKey.wasPressedThisFrame)
         {
-            if (confirmPanel != null && confirmPanel.activeSelf) ShowConfirm(false);
+            if (creditsPanel != null && creditsPanel.activeSelf) ShowCredits(false);
+            else if (confirmPanel != null && confirmPanel.activeSelf) ShowConfirm(false);
             else if (IsPaused) Resume();
             else Pause();
+        }
+    }
+
+    void ShowCredits(bool show)
+    {
+        if (creditsPanel != null)
+        {
+            creditsPanel.SetActive(show);
         }
     }
 
@@ -124,6 +155,7 @@ public class PauseMenu : MonoBehaviour
         IsPaused = false;
         menu.SetActive(false);
         ShowConfirm(false);
+        ShowCredits(false);
         Time.timeScale = 1f;
         SetPlayerControl(true);
         Cursor.lockState = CursorLockMode.Locked;
