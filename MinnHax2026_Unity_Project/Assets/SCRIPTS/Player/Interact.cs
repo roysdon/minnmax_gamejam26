@@ -19,6 +19,7 @@ public class Interact : MonoBehaviour
 
     [Header("Interact w/ Sound")]
     public bool canCaptureSounds = true;
+    public bool canPlaySounds = true;
     public InputActionReference takeSoundActionReference;
     public InputActionReference playSoundActionReference;
     public InputActionReference nextSoundActionReference;
@@ -98,12 +99,12 @@ public class Interact : MonoBehaviour
             }
         }
 
-        if (playSoundActionReference.action.triggered)
+        if (canPlaySounds && playSoundActionReference.action.triggered)
         {
             PlaySound();
         }
 
-        if (nextSoundActionReference.action.triggered)
+        if (canPlaySounds && nextSoundActionReference.action.triggered)
         {
             CycleSound(true);
         }

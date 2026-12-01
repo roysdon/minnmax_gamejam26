@@ -38848,6 +38848,63 @@ Mesh:
       - serializedVersion: 1
         m_IndexStart: 0
         m_IndexCount: 0
+--- !u!1001 &1573112005
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 4721332922442302984, guid: 61d75efee8094491d951f323ad6b2dac, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -49.6
+      objectReference: {fileID: 0}
+    - target: {fileID: 4721332922442302984, guid: 61d75efee8094491d951f323ad6b2dac, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 2.9999998
+      objectReference: {fileID: 0}
+    - target: {fileID: 4721332922442302984, guid: 61d75efee8094491d951f323ad6b2dac, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 33.619602
+      objectReference: {fileID: 0}
+    - target: {fileID: 4721332922442302984, guid: 61d75efee8094491d951f323ad6b2dac, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.7246859
+      objectReference: {fileID: 0}
+    - target: {fileID: 4721332922442302984, guid: 61d75efee8094491d951f323ad6b2dac, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4721332922442302984, guid: 61d75efee8094491d951f323ad6b2dac, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0.6890794
+      objectReference: {fileID: 0}
+    - target: {fileID: 4721332922442302984, guid: 61d75efee8094491d951f323ad6b2dac, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4721332922442302984, guid: 61d75efee8094491d951f323ad6b2dac, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4721332922442302984, guid: 61d75efee8094491d951f323ad6b2dac, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4721332922442302984, guid: 61d75efee8094491d951f323ad6b2dac, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7960933231911493946, guid: 61d75efee8094491d951f323ad6b2dac, type: 3}
+      propertyPath: m_Name
+      value: Cassette_Deck
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 61d75efee8094491d951f323ad6b2dac, type: 3}
 --- !u!43 &1577194262
 Mesh:
   m_ObjectHideFlags: 0
@@ -46182,7 +46239,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: You can also steal sounds from objects and play them yourself!
+  m_text: In some levels (actually just one) you can use a recorder to steal sounds and play them yourself!
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -54665,6 +54722,7 @@ MonoBehaviour:
   move: 180
   damp: 10
   canCaptureSounds: 1
+  canPlaySounds: 1
   takeSoundActionReference: {fileID: 7109297797430075192, guid: 4419d82f33d36e848b3ed5af4c8da37e, type: 3}
   playSoundActionReference: {fileID: -4804129657847684658, guid: 4419d82f33d36e848b3ed5af4c8da37e, type: 3}
   nextSoundActionReference: {fileID: 6406147917012426209, guid: 4419d82f33d36e848b3ed5af4c8da37e, type: 3}
@@ -55894,3 +55952,4 @@ SceneRoots:
   - {fileID: 454588164588065865}
   - {fileID: 1098135680055288305}
   - {fileID: 1493788520}
+  - {fileID: 1573112005}

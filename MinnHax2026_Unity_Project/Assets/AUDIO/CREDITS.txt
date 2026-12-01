@@ -14,6 +14,8 @@ SFX/Shimmer.wav - a looped section of "shimmering sound" by indyarts, freesound.
 license not yet checked)
 SFX/Leaf_Crumple.wav, SFX/Leaf_Crumple_Deep.wav - "crumple dry leaf 1" by elliotlp, freesound.org/s/235755 (trimmed;
 the Deep version pitched down 5 semitones with a bass boost; license not yet checked)
+SFX/Cassette_Insert.wav - "13146 inserting casette into tape deck" by robinhood76, freesound.org/s/760868 (rumble filtered,
+lightly denoised, trimmed, levelled quieter; license not yet checked)
 SFX/Finale_Rumble.wav - "digging" by prozaciswack, freesound.org/s/82722 (low-passed, quieter), layered with
 Leaf_Crumple_Deep (license not yet checked)
 Models: Props/LilypadPoly "Lily pad" by Pushilin (Google Poly); Props/Bonsai "Bonsai Tree" (Poly-style pack; author
