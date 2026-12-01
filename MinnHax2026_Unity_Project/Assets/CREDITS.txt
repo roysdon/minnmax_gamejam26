@@ -1,18 +1,34 @@
-SOUNDS (freesound.org)
-Harbour11 - "Trumpet1.wav" (CC BY 4.0)
-JPBILLINGSLEYJR - "tufted titmouse calling" (CC BY-NC 4.0)
-Robinhood76 - "13146 inserting casette into tape deck" (CC BY-NC 4.0)
-Thanks also to (CC0): SnowFightStudios, aunrea, xoiziox, DreamSavvyr, rabeladdie, Qvantor, el_boss, IndyArts, elliotlp, prozaciswack, NaturesTemper, sheilaruiz6666
+SOUNDS
+Harbour11 - "Trumpet1.wav" (CC BY 4.0, freesound.org)
+JPBILLINGSLEYJR - "tufted titmouse calling" (CC BY-NC 4.0, freesound.org)
+Robinhood76 - "13146 inserting casette into tape deck" (CC BY-NC 4.0, freesound.org)
+Thanks also to (CC0, freesound.org): SnowFightStudios, aunrea, xoiziox, DreamSavvyr, rabeladdie, Qvantor, el_boss, IndyArts, elliotlp, prozaciswack, NaturesTemper, sheilaruiz6666
+Pixabay - Sound effects, human-generated (Pixabay Content License)
+MinnMax - MinnMax Jingle
+Gustav Holst - Jupiter, the Bringer of Jollity (public domain)
+Library of Congress - "Uncle Josh Buys an Automobile", "A Police Court Scene" (public domain)
 
-MODELS (poly.pizza)
-Poly by Google - Beanstalk, Cobra, Frog, Grasshopper, Lily pad, Log, Long eared owl, Record player, Sparrow, Tree branch, Trumpet, Vines, Vinyl record (CC BY 3.0)
-Zsky - Bass, Drum Set, Flower Bed, Flower Pot, Guitar (CC BY 3.0)
-Chris Ross - Bonsai Tree (CC BY 3.0)
-Jason Toff - Casette Player (CC BY 3.0)
-jeremy - Bee (CC BY 3.0)
-Milan Uherčík - Synth brick (CC BY 3.0)
-sirkitree - Toy Mouse (CC BY 3.0)
-Thanks also to (CC0): Quaternius (Stylized Nature MegaKit, Bench, Flowers, Fox/Horse/Stag Statues), Kay Lousberg (Arch, Post Lantern), iPoly3D (Mic)
+MODELS & TEXTURES
+Poly by Google - Beanstalk, Cobra, Frog, Grasshopper, Lily pad, Log, Long eared owl, Record player, Sparrow, Tree branch, Trumpet, Vines, Vinyl record (CC BY 3.0, poly.pizza)
+Zsky - Bass, Drum Set, Flower Bed, Flower Pot, Guitar (CC BY 3.0, poly.pizza)
+Chris Ross - Bonsai Tree (CC BY 3.0, poly.pizza)
+Jason Toff - Casette Player (CC BY 3.0, poly.pizza)
+jeremy - Bee (CC BY 3.0, poly.pizza)
+Milan Uherčík - Synth brick (CC BY 3.0, poly.pizza)
+sirkitree - Toy Mouse (CC BY 3.0, poly.pizza)
+Solar System Scope - Solar Textures (CC BY 4.0)
+Ariel Alves - Safe Vault (Sketchfab)
+EVA-Stud - Toy-style Safe (Sketchfab)
+cubemelongames - Octo Alien (Sketchfab)
+Ndevisuals - Cute Alien Character (Sketchfab)
+Ledyondev - Lock (Sketchfab)
+Hayley Jacka - Toy Box (Sketchfab)
+Dmitry Andreev - Fast Mobile Black Hole URP (Unity Asset Store)
+Knightferret Studios - Simple Modular Pillars (Unity Asset Store)
+rpgwhitelock - AllSky Free - 10 Sky / Skybox Set (Unity Asset Store)
+MinnMax - MinnMax Logo, Pictures of JeffM
+CBC - Picture of Haley Gaming at 4 AM
+Thanks also to (CC0): Kenney (Space Kit, Furniture Kit, Space Skyboxes), Quaternius (Stylized Nature MegaKit, Bench, Flowers, Fox/Horse/Stag Statues), Kay Lousberg (Arch, Post Lantern), iPoly3D (Mic)
 
 FONTS
 Omnibus-Type - Archivo Black (SIL OFL 1.1)
@@ -22,3 +38,5 @@ CC BY 3.0 / 4.0: creativecommons.org/licenses/by/3.0, creativecommons.org/licens
 CC BY-NC 4.0: creativecommons.org/licenses/by-nc/4.0 (non-commercial use only)
 CC0: public domain, creativecommons.org/publicdomain/zero/1.0
 SIL OFL 1.1: openfontlicense.org
+Pixabay Content License: pixabay.com/service/license-summary
+Unity Asset Store: Standard Unity Asset Store EULA, unity.com/legal/as-terms

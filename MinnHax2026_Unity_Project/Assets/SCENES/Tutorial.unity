@@ -8384,7 +8384,7 @@ GameObject:
   - component: {fileID: 403393370}
   - component: {fileID: 403393369}
   m_Layer: 6
-  m_Name: Cylinder
+  m_Name: Toy Drum
   m_TagString: Pickup
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -12021,7 +12021,7 @@ GameObject:
   - component: {fileID: 508902058}
   - component: {fileID: 508902057}
   m_Layer: 6
-  m_Name: Cube (4)
+  m_Name: Brick Block
   m_TagString: Pickup
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -12291,7 +12291,7 @@ GameObject:
   - component: {fileID: 511050715}
   - component: {fileID: 511050714}
   m_Layer: 6
-  m_Name: Cube (3)
+  m_Name: Blue Block
   m_TagString: Pickup
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -17913,7 +17913,7 @@ GameObject:
   - component: {fileID: 789914633}
   - component: {fileID: 789914632}
   m_Layer: 6
-  m_Name: Cube (2)
+  m_Name: Orange Block
   m_TagString: Pickup
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -25788,7 +25788,7 @@ GameObject:
   - component: {fileID: 1075378471}
   - component: {fileID: 1075378478}
   m_Layer: 6
-  m_Name: Sphere
+  m_Name: Black Ball
   m_TagString: Pickup
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -31644,7 +31644,7 @@ GameObject:
   - component: {fileID: 1238006417}
   - component: {fileID: 1238006416}
   m_Layer: 6
-  m_Name: Cube
+  m_Name: Red Block
   m_TagString: Pickup
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -37145,6 +37145,14 @@ PrefabInstance:
       propertyPath: m_Name
       value: PauseMenu
       objectReference: {fileID: 0}
+    - target: {fileID: 7801934979738425753, guid: 00fdf7b40cd074546a049e1ca0619acb, type: 3}
+      propertyPath: m_fontColor32.rgba
+      value: 4281479730
+      objectReference: {fileID: 0}
+    - target: {fileID: 7801934979738425753, guid: 00fdf7b40cd074546a049e1ca0619acb, type: 3}
+      propertyPath: m_TextStyleHashCode
+      value: -1183493901
+      objectReference: {fileID: 0}
     - target: {fileID: 7981250451979009540, guid: 00fdf7b40cd074546a049e1ca0619acb, type: 3}
       propertyPath: m_AnchorMax.y
       value: 0
@@ -37191,6 +37199,30 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8034996919325407674, guid: 00fdf7b40cd074546a049e1ca0619acb, type: 3}
       propertyPath: m_AnchoredPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8126898729311906223, guid: 00fdf7b40cd074546a049e1ca0619acb, type: 3}
+      propertyPath: m_AnchorMax.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8126898729311906223, guid: 00fdf7b40cd074546a049e1ca0619acb, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8126898729311906223, guid: 00fdf7b40cd074546a049e1ca0619acb, type: 3}
+      propertyPath: m_AnchorMin.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8126898729311906223, guid: 00fdf7b40cd074546a049e1ca0619acb, type: 3}
+      propertyPath: m_AnchorMin.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8126898729311906223, guid: 00fdf7b40cd074546a049e1ca0619acb, type: 3}
+      propertyPath: m_SizeDelta.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8126898729311906223, guid: 00fdf7b40cd074546a049e1ca0619acb, type: 3}
+      propertyPath: m_SizeDelta.y
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 8269828011719723252, guid: 00fdf7b40cd074546a049e1ca0619acb, type: 3}
@@ -46915,7 +46947,7 @@ GameObject:
   - component: {fileID: 1865459242}
   - component: {fileID: 1865459241}
   m_Layer: 6
-  m_Name: Cube (1)
+  m_Name: Wooden Block
   m_TagString: Pickup
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -49910,7 +49942,7 @@ GameObject:
   - component: {fileID: 1997123224}
   - component: {fileID: 1997123230}
   m_Layer: 6
-  m_Name: Cube (5)
+  m_Name: Bouncy Block
   m_TagString: Pickup
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -51787,7 +51819,7 @@ GameObject:
   - component: {fileID: 2057778124}
   - component: {fileID: 2057778123}
   m_Layer: 6
-  m_Name: Sphere (1)
+  m_Name: MinnMax Ball
   m_TagString: Pickup
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -51952,7 +51984,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e203fd87d6c24821a17397e779da66fd, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Pickupable
-  displayName: 
+  displayName: the MinnMax ball
   onPickedUp:
     m_PersistentCalls:
       m_Calls: []
@@ -54098,7 +54130,7 @@ GameObject:
   - component: {fileID: 3594116678835854318}
   - component: {fileID: 3594116678835854317}
   m_Layer: 6
-  m_Name: rover
+  m_Name: Rover
   m_TagString: Pickup
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -54151,8 +54183,8 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 20
-  m_fontSizeBase: 20
+  m_fontSize: 24
+  m_fontSizeBase: 24
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
@@ -54935,7 +54967,7 @@ RectTransform:
   m_AnchorMin: {x: 1, y: 0.5}
   m_AnchorMax: {x: 1, y: 0.5}
   m_AnchoredPosition: {x: -24, y: 0}
-  m_SizeDelta: {x: 300, y: 360}
+  m_SizeDelta: {x: 340, y: 400}
   m_Pivot: {x: 1, y: 0.5}
 --- !u!1 &5287856343659479030
 GameObject:
@@ -54967,12 +54999,12 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0cd44c1031e13a943bb63640046fad76, type: 3}
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.CanvasScaler
-  m_UiScaleMode: 0
+  m_UiScaleMode: 1
   m_ReferencePixelsPerUnit: 100
   m_ScaleFactor: 1
-  m_ReferenceResolution: {x: 800, y: 600}
+  m_ReferenceResolution: {x: 1920, y: 1080}
   m_ScreenMatchMode: 0
-  m_MatchWidthOrHeight: 0
+  m_MatchWidthOrHeight: 1
   m_PhysicalUnit: 3
   m_FallbackScreenDPI: 96
   m_DefaultSpriteDPI: 96
