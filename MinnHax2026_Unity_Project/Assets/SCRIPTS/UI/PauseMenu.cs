@@ -3,6 +3,7 @@ using TMPro;
 using UnityEngine;
 using UnityEngine.EventSystems;
 using UnityEngine.InputSystem;
+using UnityEngine.SceneManagement;
 using UnityEngine.UI;
 
 // Set volume and mouse sensitivity
@@ -14,6 +15,13 @@ public class PauseMenu : MonoBehaviour
     public Slider volumeSlider = null;
     public TMP_Text volumeValue = null;
     public Button resumeButton = null;
+
+    [Header("Return to Hub")]
+    public Button hubButton = null;
+    public GameObject confirmPanel = null;
+    public Button confirmYes = null;
+    public Button confirmNo = null;
+    public string hubScene = "Hub";
 
     public float baseLookSpeed = 2f;
 
@@ -37,6 +45,10 @@ public class PauseMenu : MonoBehaviour
         {
             menu.SetActive(false);
         }
+        if (confirmPanel != null)
+        {
+            confirmPanel.SetActive(false);
+        }
     }
 
     void Start()
@@ -58,15 +70,43 @@ public class PauseMenu : MonoBehaviour
         SetVolume(volumeSlider.value);
 
         resumeButton.onClick.AddListener(Resume);
+
+        if (hubButton != null)
+        {
+            // Already in the hub
+            hubButton.gameObject.SetActive(SceneManager.GetActiveScene().name != hubScene);
+            hubButton.onClick.AddListener(() => ShowConfirm(true));
+        }
+        if (confirmYes != null) confirmYes.onClick.AddListener(ReturnToHub);
+        if (confirmNo != null) confirmNo.onClick.AddListener(() => ShowConfirm(false));
     }
 
     void Update()
     {
         if (Keyboard.current != null && Keyboard.current.escapeKey.wasPressedThisFrame)
         {
-            if (IsPaused) Resume();
+            if (confirmPanel != null && confirmPanel.activeSelf) ShowConfirm(false);
+            else if (IsPaused) Resume();
             else Pause();
         }
+    }
+
+    void ShowConfirm(bool show)
+    {
+        if (confirmPanel != null)
+        {
+            confirmPanel.SetActive(show);
+        }
+    }
+
+    void ReturnToHub()
+    {
+        PlayerPrefs.Save();
+        IsPaused = false;
+        Time.timeScale = 1f;
+        Cursor.lockState = CursorLockMode.Locked;
+        Cursor.visible = false;
+        SceneManager.LoadScene(hubScene);
     }
 
     public void Pause()
@@ -83,6 +123,7 @@ public class PauseMenu : MonoBehaviour
     {
         IsPaused = false;
         menu.SetActive(false);
+        ShowConfirm(false);
         Time.timeScale = 1f;
         SetPlayerControl(true);
         Cursor.lockState = CursorLockMode.Locked;

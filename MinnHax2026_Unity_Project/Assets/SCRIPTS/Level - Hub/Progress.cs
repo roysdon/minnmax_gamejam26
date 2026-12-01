@@ -11,8 +11,8 @@ public class Progress : MonoBehaviour
 
     public GameObject spaceSafe;
     public GameObject spacePrize;
-    //public GameObject treehouseSafe;
-    //public GameObject treehousePrize;
+    public GameObject treehouseSafe;
+    public GameObject treehousePrize;
 
 
 
@@ -28,14 +28,14 @@ public class Progress : MonoBehaviour
             spacePrize.SetActive(true);
         }
 
-        /*if (treehouseDone == false)
+        if (treehouseDone == false)
         {
             treehouseSafe.SetActive(true);
         }
         else if (treehouseDone == true)
         {
             treehousePrize.SetActive(true);
-        }*/
+        }
         
         if (spaceDone == true && treehouseDone == true)
         {
